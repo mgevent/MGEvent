@@ -7,11 +7,11 @@
     "description": "Strona informacyjna MG EVENT."
   },
   "section_1": {
-    "description": "Strona nie korzysta z analityki ani reklamowych plików cookie. Formularz przygotowuje wiadomość w aplikacji pocztowej użytkownika i nie zapisuje danych na stronie. Kontakt w sprawach prywatności: info@mgevent.pl. Linki do Facebooka prowadzą do zewnętrznego serwisu."
+    "description": "Dane podane w formularzu służą do obsługi zapytania i kontaktu w sprawie oferty. Kontakt w sprawach prywatności: info@mgevent.pl. Linki do Facebooka prowadzą do zewnętrznego serwisu."
   },
   "section_2": {
     "heading2": "Formularz i mapa",
-    "description": "Formularz przekazuje dane do usługi FormSubmit w celu dostarczenia zapytania na pocztę firmy. Osadzona mapa Google może przekazywać dane techniczne do Google. Przed publikacją administrator powinien zweryfikować warunki usług i uzupełnić informacje o przetwarzaniu danych."
+    "description": "Formularz przekazuje dane do usługi Formspree (formspree.io), która obsługuje zgłoszenia i powiadomienia e-mail. Informacje o przetwarzaniu danych przez tę usługę są dostępne w jej polityce prywatności. Osadzona mapa Google może przekazywać dane techniczne do Google."
   },
   "extras": []
 }
