@@ -335,6 +335,12 @@
         }
       ],
       "description": ""
+    },
+    {
+      "title": "test ",
+      "category": "DJ i imprezy",
+      "description": "test test ",
+      "cover": "/assets/album-104-2.webp"
     }
   ]
 }
