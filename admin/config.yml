@@ -1,0 +1,30 @@
+backend:
+  name: github
+  repo: mgevent/MGEvent
+  branch: main
+  base_url: https://TWOJ-SERWER-OAUTH
+  auth_endpoint: auth
+locale: pl
+media_folder: assets
+public_folder: /assets
+collections:
+  - name: portfolio
+    label: Realizacje i galerie
+    files:
+      - name: gallery
+        label: Albumy
+        file: content/gallery.json
+        fields:
+          - label: Albumy
+            name: albums
+            widget: list
+            fields:
+              - {label: Tytuł, name: title, widget: string}
+              - {label: Kategoria, name: category, widget: select, options: [Technika estradowa, DJ i imprezy]}
+              - {label: Opis, name: description, widget: text, required: false}
+              - {label: Okładka, name: cover, widget: image}
+              - label: Zdjęcia
+                name: photos
+                widget: list
+                fields:
+                  - {label: Zdjęcie, name: image, widget: image}
