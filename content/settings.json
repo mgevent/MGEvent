@@ -1,0 +1,38 @@
+{
+  "logo": "/assets/logo.webp",
+  "company": "MGEVENT Maciej Góźdź",
+  "area": "Wielkopolska i okolice",
+  "phone": "577 701 886",
+  "email": "info@mgevent.pl",
+  "facebook": "https://www.facebook.com/profile.php?id=61576180883328",
+  "messenger": "https://m.me/61576180883328",
+  "map_query": "Pęckowo 64-733 Polska",
+  "accent": "#e6bc69",
+  "menu": [
+    {
+      "label": "Start",
+      "url": "index.html",
+      "visible": true
+    },
+    {
+      "label": "Technika estradowa",
+      "url": "technika.html",
+      "visible": true
+    },
+    {
+      "label": "DJ i imprezy",
+      "url": "atrakcje.html",
+      "visible": true
+    },
+    {
+      "label": "Realizacje",
+      "url": "realizacje.html",
+      "visible": true
+    },
+    {
+      "label": "Kontakt",
+      "url": "kontakt.html",
+      "visible": true
+    }
+  ]
+}

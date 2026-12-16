@@ -1,0 +1,56 @@
+{
+  "seo_title": "DJ i imprezy okolicznościowe | MG EVENT",
+  "seo_description": "Fotolustro, fotobudka 360, DJ, ciężki dym i fontanny iskier.",
+  "section_0": {
+    "eyebrow": "MG EVENT / WIELKOPOLSKA",
+    "heading": "DJ i imprezy okolicznościowe",
+    "description": "Wesela, urodziny, studniówki i imprezy firmowe. Dobierzemy oprawę do Twojej uroczystości."
+  },
+  "section_1": {
+    "eyebrow": "NASZA OFERTA",
+    "heading2": "Zaskocz swoich gości",
+    "cards": [
+      {
+        "title": "Fotolustro",
+        "description": "Interaktywne animacje, gadżety i natychmiastowe wydruki zdjęć.",
+        "image": "assets/foto-11-0.webp",
+        "visible": true,
+        "price": ""
+      },
+      {
+        "title": "Fotobudka 360",
+        "description": "Dynamiczne filmowe pamiątki dla gości.",
+        "image": "assets/foto-7-1.webp",
+        "visible": true,
+        "price": ""
+      },
+      {
+        "title": "Efekty specjalne",
+        "description": "Ciężki dym, fontanny iskier i konfetti – dobierane do warunków obiektu.",
+        "image": "assets/foto-10-1.webp",
+        "visible": true,
+        "price": ""
+      },
+      {
+        "title": "DJ i oprawa muzyczna",
+        "description": "Muzyka i oprawa imprez okolicznościowych, także z saksofonistą.",
+        "image": "assets/foto-38-1.webp",
+        "visible": true,
+        "price": ""
+      },
+      {
+        "title": "Dekoracje",
+        "description": "Oświetlenie LED, napis LOVE i dekoracje okolicznościowe.",
+        "image": "assets/foto-38-0.webp",
+        "visible": true,
+        "price": ""
+      }
+    ]
+  },
+  "section_2": {
+    "heading2": "Porozmawiajmy o Twoim wydarzeniu.",
+    "description": "Dobierzemy rozwiązania do miejsca, charakteru i skali imprezy.",
+    "button_0": "Zapytaj o wycenę →"
+  },
+  "extras": []
+}

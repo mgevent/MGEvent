@@ -1,0 +1,109 @@
+{
+  "seo_title": "Technika estradowa, nagłośnienie i oświetlenie | MG EVENT",
+  "seo_description": "MG EVENT – nagłośnienie, oświetlenie, sceny i atrakcje eventowe w Wielkopolsce.",
+  "section_0": {
+    "eyebrow": "TECHNIKA ESTRADOWA / WIELKOPOLSKA",
+    "heading": "Wydarzenia, które robią wrażenie.",
+    "description": "Scena. Światło. Dźwięk. Kompleksowa obsługa techniczna koncertów, festynów i wydarzeń firmowych.",
+    "background": "assets/foto-58-1.webp",
+    "button_0": "Zapytaj o wycenę →",
+    "button_1": "Zobacz realizacje"
+  },
+  "section_1": {
+    "eyebrow": "01 / OFERTA",
+    "heading2": "Technika, na której możesz polegać",
+    "cards": [
+      {
+        "title": "Nagłośnienie",
+        "description": "Systemy QSC LA112, LA108, KS118 i K12.2, mikrofony Shure oraz realizacja dźwięku.",
+        "image": "assets/foto-1-2.webp",
+        "visible": true,
+        "price": ""
+      },
+      {
+        "title": "Oświetlenie estradowe",
+        "description": "Oprawa świetlna koncertów, wydarzeń i występów scenicznych.",
+        "image": "assets/foto-12-7.webp",
+        "visible": true,
+        "price": ""
+      },
+      {
+        "title": "Sceny i konstrukcje",
+        "description": "Zaplecze sceniczne dopasowane do charakteru wydarzenia.",
+        "image": "assets/foto-58-2.webp",
+        "visible": true,
+        "price": ""
+      },
+      {
+        "title": "Obsługa techniczna",
+        "description": "Przygotowanie, montaż, realizacja i demontaż techniki wydarzenia.",
+        "image": "assets/foto-15-2.webp",
+        "visible": true,
+        "price": ""
+      }
+    ],
+    "button_0": "Pełna oferta techniczna →"
+  },
+  "section_2": {
+    "eyebrow": "02 / REALIZACJE",
+    "heading2": "Zobacz nas w akcji",
+    "cards": [
+      {
+        "title": "Dni Gminy Drawsko",
+        "description": "Nagłośnienie: 5 × QSC LA112 i 6 × KS118 na stronę, frontfill i odsłuchy K12.2.",
+        "image": "assets/foto-12-4.webp",
+        "visible": true,
+        "price": ""
+      },
+      {
+        "title": "Dożynki w Krzyżu Wielkopolskim",
+        "description": "Nagłośnienie, oświetlenie i obsługa techniczna. Na scenie m.in. Piękni i Młodzi Dawid Narożny.",
+        "image": "assets/foto-4-0.webp",
+        "visible": true,
+        "price": ""
+      },
+      {
+        "title": "Święto Plonów w Pełczy",
+        "description": "Kompleksowa obsługa techniczna, światło i dźwięk. Na scenie Zespół Bajeranci.",
+        "image": "assets/foto-3-0.webp",
+        "visible": true,
+        "price": ""
+      }
+    ],
+    "button_0": "Wszystkie realizacje →"
+  },
+  "section_3": {
+    "eyebrow": "03 / ATRAKCJE",
+    "heading2": "Wyjątkowe chwile, wyjątkowa oprawa",
+    "cards": [
+      {
+        "title": "Fotolustro",
+        "description": "Interaktywne animacje, gadżety i natychmiastowe wydruki zdjęć.",
+        "image": "assets/foto-11-0.webp",
+        "visible": true,
+        "price": ""
+      },
+      {
+        "title": "Fotobudka 360",
+        "description": "Dynamiczne filmowe pamiątki dla gości.",
+        "image": "assets/foto-7-1.webp",
+        "visible": true,
+        "price": ""
+      },
+      {
+        "title": "Efekty specjalne",
+        "description": "Ciężki dym, fontanny iskier i konfetti – dobierane do warunków obiektu.",
+        "image": "assets/foto-10-1.webp",
+        "visible": true,
+        "price": ""
+      }
+    ],
+    "button_0": "Zobacz atrakcje →"
+  },
+  "section_4": {
+    "heading2": "Porozmawiajmy o Twoim wydarzeniu.",
+    "description": "Dobierzemy rozwiązania do miejsca, charakteru i skali imprezy.",
+    "button_0": "Zapytaj o wycenę →"
+  },
+  "extras": []
+}

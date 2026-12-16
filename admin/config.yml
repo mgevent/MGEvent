@@ -9,23 +9,523 @@ locale: pl
 media_folder: assets
 public_folder: /assets
 collections:
-  - name: portfolio
-    label: Realizacje i galerie
-    files:
-      - name: gallery
-        label: Albumy
-        file: content/gallery.json
+- name: portfolio
+  label: Realizacje i galerie
+  files:
+  - name: gallery
+    label: Albumy
+    file: content/gallery.json
+    fields:
+    - label: Albumy
+      name: albums
+      widget: list
+      fields:
+      - label: Tytuł
+        name: title
+        widget: string
+      - label: Kategoria
+        name: category
+        widget: select
+        options:
+        - Technika estradowa
+        - DJ i imprezy
+      - label: Opis
+        name: description
+        widget: text
+        required: false
+      - label: Okładka
+        name: cover
+        widget: image
+      - label: Zdjęcia
+        name: photos
+        widget: list
         fields:
-          - label: Albumy
-            name: albums
-            widget: list
-            fields:
-              - {label: Tytuł, name: title, widget: string}
-              - {label: Kategoria, name: category, widget: select, options: [Technika estradowa, DJ i imprezy]}
-              - {label: Opis, name: description, widget: text, required: false}
-              - {label: Okładka, name: cover, widget: image}
-              - label: Zdjęcia
-                name: photos
-                widget: list
-                fields:
-                  - {label: Zdjęcie, name: image, widget: image}
+        - label: Zdjęcie
+          name: image
+          widget: image
+- name: pages
+  label: Edycja strony
+  files:
+  - name: index
+    label: Strona główna
+    file: content/index.json
+    fields:
+    - label: Tytuł SEO
+      name: seo_title
+      widget: string
+    - label: Opis SEO
+      name: seo_description
+      widget: text
+    - label: Sekcja 1
+      name: section_0
+      widget: object
+      fields:
+      - label: Nadtytuł
+        name: eyebrow
+        widget: string
+      - label: Nagłówek
+        name: heading
+        widget: string
+      - label: Opis
+        name: description
+        widget: text
+      - label: Zdjęcie tła
+        name: background
+        widget: image
+      - label: Tekst przycisku 1
+        name: button_0
+        widget: string
+      - label: Tekst przycisku 2
+        name: button_1
+        widget: string
+    - label: Sekcja 2
+      name: section_1
+      widget: object
+      fields:
+      - label: Nadtytuł
+        name: eyebrow
+        widget: string
+      - label: Nagłówek sekcji
+        name: heading2
+        widget: string
+      - label: Elementy oferty
+        name: cards
+        widget: list
+        fields: &id001
+        - label: Tytuł
+          name: title
+          widget: string
+        - label: Opis
+          name: description
+          widget: text
+          required: false
+        - label: Zdjęcie
+          name: image
+          widget: image
+          required: false
+        - label: Widoczna
+          name: visible
+          widget: boolean
+          default: true
+        - label: Cena (opcjonalnie)
+          name: price
+          widget: string
+          required: false
+      - label: Tekst przycisku 1
+        name: button_0
+        widget: string
+    - label: Sekcja 3
+      name: section_2
+      widget: object
+      fields:
+      - label: Nadtytuł
+        name: eyebrow
+        widget: string
+      - label: Nagłówek sekcji
+        name: heading2
+        widget: string
+      - label: Elementy oferty
+        name: cards
+        widget: list
+        fields: *id001
+      - label: Tekst przycisku 1
+        name: button_0
+        widget: string
+    - label: Sekcja 4
+      name: section_3
+      widget: object
+      fields:
+      - label: Nadtytuł
+        name: eyebrow
+        widget: string
+      - label: Nagłówek sekcji
+        name: heading2
+        widget: string
+      - label: Elementy oferty
+        name: cards
+        widget: list
+        fields: *id001
+      - label: Tekst przycisku 1
+        name: button_0
+        widget: string
+    - label: Sekcja 5
+      name: section_4
+      widget: object
+      fields:
+      - label: Nagłówek sekcji
+        name: heading2
+        widget: string
+      - label: Opis
+        name: description
+        widget: text
+      - label: Tekst przycisku 1
+        name: button_0
+        widget: string
+    - label: Dodatkowe sekcje / aktualności / opinie
+      name: extras
+      widget: list
+      required: false
+      fields:
+      - label: Nagłówek
+        name: title
+        widget: string
+      - label: Treść
+        name: description
+        widget: text
+      - label: Zdjęcie
+        name: image
+        widget: image
+        required: false
+      - label: Link YouTube
+        name: video
+        widget: string
+        required: false
+  - name: technika
+    label: Technika estradowa
+    file: content/technika.json
+    fields:
+    - label: Tytuł SEO
+      name: seo_title
+      widget: string
+    - label: Opis SEO
+      name: seo_description
+      widget: text
+    - label: Sekcja 1
+      name: section_0
+      widget: object
+      fields:
+      - label: Nadtytuł
+        name: eyebrow
+        widget: string
+      - label: Nagłówek
+        name: heading
+        widget: string
+      - label: Opis
+        name: description
+        widget: text
+    - label: Sekcja 2
+      name: section_1
+      widget: object
+      fields:
+      - label: Nadtytuł
+        name: eyebrow
+        widget: string
+      - label: Nagłówek sekcji
+        name: heading2
+        widget: string
+      - label: Elementy oferty
+        name: cards
+        widget: list
+        fields: *id001
+    - label: Sekcja 3
+      name: section_2
+      widget: object
+      fields:
+      - label: Nagłówek sekcji
+        name: heading2
+        widget: string
+      - label: Opis
+        name: description
+        widget: text
+      - label: Tekst przycisku 1
+        name: button_0
+        widget: string
+    - label: Dodatkowe sekcje / aktualności / opinie
+      name: extras
+      widget: list
+      required: false
+      fields:
+      - label: Nagłówek
+        name: title
+        widget: string
+      - label: Treść
+        name: description
+        widget: text
+      - label: Zdjęcie
+        name: image
+        widget: image
+        required: false
+      - label: Link YouTube
+        name: video
+        widget: string
+        required: false
+  - name: atrakcje
+    label: DJ i atrakcje
+    file: content/atrakcje.json
+    fields:
+    - label: Tytuł SEO
+      name: seo_title
+      widget: string
+    - label: Opis SEO
+      name: seo_description
+      widget: text
+    - label: Sekcja 1
+      name: section_0
+      widget: object
+      fields:
+      - label: Nadtytuł
+        name: eyebrow
+        widget: string
+      - label: Nagłówek
+        name: heading
+        widget: string
+      - label: Opis
+        name: description
+        widget: text
+    - label: Sekcja 2
+      name: section_1
+      widget: object
+      fields:
+      - label: Nadtytuł
+        name: eyebrow
+        widget: string
+      - label: Nagłówek sekcji
+        name: heading2
+        widget: string
+      - label: Elementy oferty
+        name: cards
+        widget: list
+        fields: *id001
+    - label: Sekcja 3
+      name: section_2
+      widget: object
+      fields:
+      - label: Nagłówek sekcji
+        name: heading2
+        widget: string
+      - label: Opis
+        name: description
+        widget: text
+      - label: Tekst przycisku 1
+        name: button_0
+        widget: string
+    - label: Dodatkowe sekcje / aktualności / opinie
+      name: extras
+      widget: list
+      required: false
+      fields:
+      - label: Nagłówek
+        name: title
+        widget: string
+      - label: Treść
+        name: description
+        widget: text
+      - label: Zdjęcie
+        name: image
+        widget: image
+        required: false
+      - label: Link YouTube
+        name: video
+        widget: string
+        required: false
+  - name: realizacje
+    label: Realizacje
+    file: content/realizacje.json
+    fields:
+    - label: Tytuł SEO
+      name: seo_title
+      widget: string
+    - label: Opis SEO
+      name: seo_description
+      widget: text
+    - label: Sekcja 1
+      name: section_0
+      widget: object
+      fields:
+      - label: Nadtytuł
+        name: eyebrow
+        widget: string
+      - label: Nagłówek
+        name: heading
+        widget: string
+      - label: Opis
+        name: description
+        widget: text
+    - label: Sekcja 2
+      name: section_1
+      widget: object
+      fields:
+      - label: Nadtytuł
+        name: eyebrow
+        widget: string
+      - label: Nagłówek sekcji
+        name: heading2
+        widget: string
+    - label: Sekcja 3
+      name: section_2
+      widget: object
+      fields:
+      - label: Nagłówek sekcji
+        name: heading2
+        widget: string
+      - label: Opis
+        name: description
+        widget: text
+      - label: Tekst przycisku 1
+        name: button_0
+        widget: string
+    - label: Dodatkowe sekcje / aktualności / opinie
+      name: extras
+      widget: list
+      required: false
+      fields:
+      - label: Nagłówek
+        name: title
+        widget: string
+      - label: Treść
+        name: description
+        widget: text
+      - label: Zdjęcie
+        name: image
+        widget: image
+        required: false
+      - label: Link YouTube
+        name: video
+        widget: string
+        required: false
+  - name: kontakt
+    label: Kontakt
+    file: content/kontakt.json
+    fields:
+    - label: Tytuł SEO
+      name: seo_title
+      widget: string
+    - label: Opis SEO
+      name: seo_description
+      widget: text
+    - label: Sekcja 1
+      name: section_0
+      widget: object
+      fields:
+      - label: Nadtytuł
+        name: eyebrow
+        widget: string
+      - label: Nagłówek
+        name: heading
+        widget: string
+      - label: Opis
+        name: description
+        widget: text
+    - label: Dodatkowe sekcje / aktualności / opinie
+      name: extras
+      widget: list
+      required: false
+      fields:
+      - label: Nagłówek
+        name: title
+        widget: string
+      - label: Treść
+        name: description
+        widget: text
+      - label: Zdjęcie
+        name: image
+        widget: image
+        required: false
+      - label: Link YouTube
+        name: video
+        widget: string
+        required: false
+  - name: prywatnosc
+    label: Prywatność
+    file: content/prywatnosc.json
+    fields:
+    - label: Tytuł SEO
+      name: seo_title
+      widget: string
+    - label: Opis SEO
+      name: seo_description
+      widget: text
+    - label: Sekcja 1
+      name: section_0
+      widget: object
+      fields:
+      - label: Nadtytuł
+        name: eyebrow
+        widget: string
+      - label: Nagłówek
+        name: heading
+        widget: string
+      - label: Opis
+        name: description
+        widget: text
+    - label: Sekcja 2
+      name: section_1
+      widget: object
+      fields:
+      - label: Opis
+        name: description
+        widget: text
+    - label: Sekcja 3
+      name: section_2
+      widget: object
+      fields:
+      - label: Nagłówek sekcji
+        name: heading2
+        widget: string
+      - label: Opis
+        name: description
+        widget: text
+    - label: Dodatkowe sekcje / aktualności / opinie
+      name: extras
+      widget: list
+      required: false
+      fields:
+      - label: Nagłówek
+        name: title
+        widget: string
+      - label: Treść
+        name: description
+        widget: text
+      - label: Zdjęcie
+        name: image
+        widget: image
+        required: false
+      - label: Link YouTube
+        name: video
+        widget: string
+        required: false
+  - name: settings
+    label: Ustawienia wspólne
+    file: content/settings.json
+    fields:
+    - label: Logo
+      name: logo
+      widget: image
+    - label: Firma
+      name: company
+      widget: string
+    - label: Obszar
+      name: area
+      widget: string
+    - label: Telefon
+      name: phone
+      widget: string
+    - label: E-mail
+      name: email
+      widget: string
+    - label: Facebook
+      name: facebook
+      widget: string
+    - label: Messenger
+      name: messenger
+      widget: string
+    - label: Lokalizacja mapy
+      name: map_query
+      widget: string
+    - label: Kolor akcentu
+      name: accent
+      widget: string
+    - label: Menu
+      name: menu
+      widget: list
+      fields:
+      - label: Nazwa
+        name: label
+        widget: string
+      - label: Adres podstrony
+        name: url
+        widget: string
+      - label: Widoczna
+        name: visible
+        widget: boolean
+        default: true

@@ -1,0 +1,49 @@
+{
+  "seo_title": "Technika estradowa | MG EVENT",
+  "seo_description": "Profesjonalne nagłośnienie, oświetlenie i sceny.",
+  "section_0": {
+    "eyebrow": "MG EVENT / WIELKOPOLSKA",
+    "heading": "Technika estradowa",
+    "description": "Od kameralnych koncertów po duże wydarzenia plenerowe. Współpracujemy z instytucjami kultury, firmami i organizatorami wydarzeń."
+  },
+  "section_1": {
+    "eyebrow": "NASZE USŁUGI",
+    "heading2": "Kompleksowa obsługa",
+    "cards": [
+      {
+        "title": "Nagłośnienie",
+        "description": "Systemy QSC LA112, LA108, KS118 i K12.2, mikrofony Shure oraz realizacja dźwięku.",
+        "image": "assets/foto-1-2.webp",
+        "visible": true,
+        "price": ""
+      },
+      {
+        "title": "Oświetlenie estradowe",
+        "description": "Oprawa świetlna koncertów, wydarzeń i występów scenicznych.",
+        "image": "assets/foto-12-7.webp",
+        "visible": true,
+        "price": ""
+      },
+      {
+        "title": "Sceny i konstrukcje",
+        "description": "Zaplecze sceniczne dopasowane do charakteru wydarzenia.",
+        "image": "assets/foto-58-2.webp",
+        "visible": true,
+        "price": ""
+      },
+      {
+        "title": "Obsługa techniczna",
+        "description": "Przygotowanie, montaż, realizacja i demontaż techniki wydarzenia.",
+        "image": "assets/foto-15-2.webp",
+        "visible": true,
+        "price": ""
+      }
+    ]
+  },
+  "section_2": {
+    "heading2": "Porozmawiajmy o Twoim wydarzeniu.",
+    "description": "Dobierzemy rozwiązania do miejsca, charakteru i skali imprezy.",
+    "button_0": "Zapytaj o wycenę →"
+  },
+  "extras": []
+}
