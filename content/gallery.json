@@ -340,7 +340,18 @@
       "title": "test ",
       "category": "DJ i imprezy",
       "description": "test test ",
-      "cover": "/assets/album-104-2.webp"
+      "cover": "/assets/album-104-2.webp",
+      "photos": [
+        {
+          "image": "/assets/album-104-2.webp"
+        },
+        {
+          "image": "/assets/album-104-0.webp"
+        },
+        {
+          "image": "/assets/album-20-0.webp"
+        }
+      ]
     }
   ]
 }
