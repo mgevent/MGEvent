@@ -529,3 +529,26 @@ collections:
         name: visible
         widget: boolean
         default: true
+  - name: hero_slider
+    label: Pokaz zdjęć w tle
+    file: content/hero-slider.json
+    fields:
+    - label: Włącz automatyczny pokaz
+      name: enabled
+      widget: boolean
+      default: true
+    - label: Czas wyświetlania zdjęcia (sekundy)
+      name: seconds
+      widget: number
+      value_type: int
+      min: 3
+      max: 30
+      default: 5
+    - label: Zdjęcia – kolejność wyświetlania
+      name: slides
+      widget: list
+      required: false
+      fields:
+      - label: Zdjęcie
+        name: image
+        widget: image
