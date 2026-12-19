@@ -33,6 +33,11 @@
       "label": "Kontakt",
       "url": "kontakt.html",
       "visible": true
+    },
+    {
+      "visible": true,
+      "label": "Facebook",
+      "url": "https://www.facebook.com/profile.php?id=61576180883328"
     }
   ]
 }
