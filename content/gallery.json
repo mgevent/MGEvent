@@ -315,43 +315,6 @@
         }
       ],
       "description": ""
-    },
-    {
-      "title": "Scena, światło i dźwięk",
-      "category": "Technika estradowa",
-      "cover": "assets/album-104-0.webp",
-      "photos": [
-        {
-          "image": "assets/album-104-0.webp"
-        },
-        {
-          "image": "assets/album-104-1.webp"
-        },
-        {
-          "image": "assets/album-104-2.webp"
-        },
-        {
-          "image": "assets/album-104-3.webp"
-        }
-      ],
-      "description": ""
-    },
-    {
-      "title": "test ",
-      "category": "DJ i imprezy",
-      "description": "test test ",
-      "cover": "/assets/album-104-2.webp",
-      "photos": [
-        {
-          "image": "/assets/album-104-2.webp"
-        },
-        {
-          "image": "/assets/album-104-0.webp"
-        },
-        {
-          "image": "/assets/album-20-0.webp"
-        }
-      ]
     }
   ]
 }
