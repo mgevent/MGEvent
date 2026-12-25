@@ -89,6 +89,12 @@
         "image": "assets/foto-7-1.webp",
         "visible": true,
         "price": ""
+      },
+      {
+        "visible": true,
+        "title": "Ciężki dym",
+        "description": "Efekt tańca w chmurach, idealny na pierwszy taniec i wyjątkowe momenty uroczystości.\n\n",
+        "image": "/assets/855053322_122191954298872696_655159917370260449_n.jfif"
       }
     ],
     "button_0": "Zobacz atrakcje →"
