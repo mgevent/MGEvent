@@ -27,9 +27,14 @@
       {
         "title": "Efekty specjalne",
         "description": "Ciężki dym, fontanny iskier i konfetti – dobierane do warunków obiektu.",
-        "image": "assets/foto-10-1.webp",
+        "image": "/assets/855053322_122191954298872696_655159917370260449_n.jfif",
         "visible": true,
-        "price": ""
+        "price": "",
+        "photos": [
+          {
+            "image": "/assets/854707926_122191954322872696_1048633553130526921_n.jfif"
+          }
+        ]
       },
       {
         "title": "DJ i oprawa muzyczna",
