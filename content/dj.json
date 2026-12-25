@@ -11,13 +11,6 @@
     "heading2": "Muzyka na każdą okazję",
     "cards": [
       {
-        "title": "DJ i oprawa muzyczna",
-        "description": "Muzyka i oprawa imprez okolicznościowych, także z saksofonistą.",
-        "image": "assets/foto-38-1.webp",
-        "visible": true,
-        "price": ""
-      },
-      {
         "title": "Imprezy okolicznościowe",
         "description": "Wybrane zdjęcia z naszych imprez.",
         "image": "assets/album-31-0.webp",
@@ -41,36 +34,6 @@
             "image": "assets/album-31-5.webp"
           }
         ],
-        "visible": true,
-        "price": ""
-      },
-      {
-        "title": "Osiemnastki",
-        "description": "Oprawa muzyczna osiemnastych urodzin.",
-        "visible": true,
-        "price": ""
-      },
-      {
-        "title": "Wesela",
-        "description": "Muzyka dopasowana do pary młodej i gości.",
-        "visible": true,
-        "price": ""
-      },
-      {
-        "title": "Urodziny i jubileusze",
-        "description": "Oprawa muzyczna rodzinnych uroczystości.",
-        "visible": true,
-        "price": ""
-      },
-      {
-        "title": "Studniówki",
-        "description": "Muzyka i oprawa imprez szkolnych.",
-        "visible": true,
-        "price": ""
-      },
-      {
-        "title": "Imprezy firmowe",
-        "description": "Oprawa muzyczna wydarzeń firmowych.",
         "visible": true,
         "price": ""
       }
