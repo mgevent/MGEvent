@@ -89,13 +89,6 @@
         "image": "assets/foto-7-1.webp",
         "visible": true,
         "price": ""
-      },
-      {
-        "title": "Efekty specjalne",
-        "description": "Ciężki dym, fontanny iskier i konfetti – dobierane do warunków obiektu.",
-        "image": "assets/foto-10-1.webp",
-        "visible": true,
-        "price": ""
       }
     ],
     "button_0": "Zobacz atrakcje →"
