@@ -44,7 +44,12 @@
         "slug": "fontanny-iskier",
         "description": "Efektowna oprawa pierwszego tańca, wejścia na salę lub innych ważnych momentów. Dobierana do warunków obiektu.",
         "visible": true,
-        "price": ""
+        "price": "",
+        "photos": [
+          {
+            "image": "/assets/854707926_122191954322872696_1048633553130526921_n.jfif"
+          }
+        ]
       },
       {
         "title": "Napis LOVE",
