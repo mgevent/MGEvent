@@ -1,10 +1,10 @@
 {
-  "seo_title": "DJ i imprezy okolicznościowe | MG EVENT",
-  "seo_description": "Fotolustro, fotobudka 360, DJ, ciężki dym i fontanny iskier.",
+  "seo_title": "Atrakcje eventowe na wesele i imprezy | MG EVENT",
+  "seo_description": "Fotolustro, fotobudka 360, ciężki dym, fontanny iskier, napis LOVE, oświetlenie dekoracyjne i konfetti w Wielkopolsce.",
   "section_0": {
     "eyebrow": "MG EVENT / WIELKOPOLSKA",
-    "heading": "DJ i imprezy okolicznościowe",
-    "description": "Wesela, urodziny, studniówki i imprezy firmowe. Dobierzemy oprawę do Twojej uroczystości."
+    "heading": "Atrakcje eventowe",
+    "description": "Zaskocz swoich gości. Wybierz fotobudkę, efekty specjalne i dekoracje dopasowane do Twojego wydarzenia."
   },
   "section_1": {
     "eyebrow": "NASZA OFERTA",
@@ -15,33 +15,49 @@
         "description": "Interaktywne animacje, gadżety i natychmiastowe wydruki zdjęć.",
         "image": "assets/foto-11-0.webp",
         "visible": true,
-        "price": ""
+        "price": "",
+        "slug": "fotolustro"
       },
       {
         "title": "Fotobudka 360",
         "description": "Dynamiczne filmowe pamiątki dla gości.",
         "image": "assets/foto-7-1.webp",
         "visible": true,
-        "price": ""
+        "price": "",
+        "slug": "fotobudka-360"
       },
       {
-        "title": "Efekty specjalne",
-        "description": "Ciężki dym, fontanny iskier i konfetti – dobierane do warunków obiektu.",
-        "image": "assets/foto-10-1.webp",
+        "title": "Ciężki dym",
+        "slug": "ciezki-dym",
+        "description": "Efekt tańca w chmurach, idealny na pierwszy taniec i wyjątkowe momenty uroczystości.",
         "visible": true,
         "price": ""
       },
       {
-        "title": "DJ i oprawa muzyczna",
-        "description": "Muzyka i oprawa imprez okolicznościowych, także z saksofonistą.",
-        "image": "assets/foto-38-1.webp",
+        "title": "Fontanny iskier",
+        "slug": "fontanny-iskier",
+        "description": "Efektowna oprawa pierwszego tańca, wejścia na salę lub innych ważnych momentów. Dobierana do warunków obiektu.",
         "visible": true,
         "price": ""
       },
       {
-        "title": "Dekoracje",
-        "description": "Oświetlenie LED, napis LOVE i dekoracje okolicznościowe.",
-        "image": "assets/foto-38-0.webp",
+        "title": "Napis LOVE",
+        "slug": "napis-love",
+        "description": "Podświetlana dekoracja na wesele i inne wyjątkowe okazje.",
+        "visible": true,
+        "price": ""
+      },
+      {
+        "title": "Oświetlenie dekoracyjne",
+        "slug": "oswietlenie-dekoracyjne",
+        "description": "Kolor i światło dopasowane do klimatu sali oraz charakteru wydarzenia.",
+        "visible": true,
+        "price": ""
+      },
+      {
+        "title": "Konfetti",
+        "slug": "konfetti",
+        "description": "Efekt specjalny podkreślający kulminacyjne momenty imprezy, dobierany do warunków obiektu.",
         "visible": true,
         "price": ""
       }
@@ -52,5 +68,16 @@
     "description": "Dobierzemy rozwiązania do miejsca, charakteru i skali imprezy.",
     "button_0": "Zapytaj o wycenę →"
   },
-  "extras": []
+  "extras": [
+    {
+      "title": "Efekty specjalne",
+      "description": "Ciężki dym, fontanny iskier i konfetti – dobierane do warunków obiektu.",
+      "image": "assets/foto-10-1.webp"
+    },
+    {
+      "title": "Dekoracje",
+      "description": "Oświetlenie LED, napis LOVE i dekoracje okolicznościowe.",
+      "image": "assets/foto-38-0.webp"
+    }
+  ]
 }

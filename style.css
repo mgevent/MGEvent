@@ -49,3 +49,26 @@ header{padding:10px 4%;background:#09090b;gap:24px}.brand img{width:128px;height
 .review-note,#review-status{font-size:13px}
 @media(max-width:700px){.review-list{grid-template-columns:1fr}}
 .star-options label:has(~ label input:checked){color:var(--accent,#e6bc69)}
+
+/* V4.6 – navigation and attraction detail pages */
+nav{align-items:center;gap:clamp(10px,1.3vw,24px)}
+.nav-group{position:relative;min-width:0}
+.nav-group-row{display:flex;align-items:center;gap:3px}
+.nav-group-row>a{white-space:nowrap}
+.nav-section-current{color:var(--accent,#e6bc69)}
+.nav-dropdown-toggle{background:transparent;color:var(--accent,#e6bc69);border:1px solid #444;border-radius:4px;min-width:36px;min-height:36px;cursor:pointer;font:inherit;font-size:20px;line-height:1}
+.nav-submenu[hidden]{display:none}
+.nav-submenu:not([hidden]){display:flex;flex-direction:column;position:absolute;top:100%;left:0;min-width:240px;max-height:65vh;overflow:auto;background:#17171d;border:1px solid #444;border-radius:4px;padding:8px;box-shadow:0 12px 30px #0008;z-index:10}
+.nav-submenu a{padding:10px 12px;line-height:1.4;border-radius:3px}
+.nav-submenu a:hover,.nav-submenu a:focus-visible{background:#28282e;color:var(--accent,#e6bc69)}
+.attraction-more{display:inline-block;margin-top:18px}
+.service-breadcrumb{color:#c4c3ca!important;font-size:14px!important;margin-bottom:26px}
+.service-breadcrumb a{color:var(--accent,#e6bc69);text-decoration:underline}
+.service-detail p{white-space:pre-wrap;max-width:900px}
+.service-photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.service-photos a{display:block;border:1px solid #303036;border-radius:4px;overflow:hidden}
+.service-photos img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.service-video{width:100%;max-width:900px;aspect-ratio:16/9;border:0}
+@media(min-width:1051px) and (max-width:1350px){header{gap:12px;padding-left:2%;padding-right:2%}header .brand img{width:120px}header .desktop{padding:12px;font-size:13px}nav{gap:10px;font-size:13px}}
+@media(max-width:1050px){nav.open{align-items:stretch;max-height:calc(100dvh - 190px);overflow:auto;gap:5px}.nav-group-row{justify-content:space-between}.nav-group-row>a{flex:1;padding:12px}.nav-dropdown-toggle{min-width:44px;min-height:44px}.nav-submenu:not([hidden]){position:static;min-width:0;max-height:none;box-shadow:none;padding:4px 12px;margin:0 12px}.service-photos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.service-photos{gap:8px}}

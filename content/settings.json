@@ -21,6 +21,11 @@
     },
     {
       "label": "DJ i imprezy",
+      "url": "dj.html",
+      "visible": true
+    },
+    {
+      "label": "Atrakcje eventowe",
       "url": "atrakcje.html",
       "visible": true
     },

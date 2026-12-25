@@ -276,9 +276,9 @@ collections:
         name: video
         widget: string
         required: false
-  - name: atrakcje
-    label: DJ i atrakcje
-    file: content/atrakcje.json
+  - name: dj
+    label: DJ i imprezy
+    file: content/dj.json
     fields:
     - label: Tytuł SEO
       name: seo_title
@@ -312,7 +312,165 @@ collections:
       - label: Elementy oferty
         name: cards
         widget: list
-        fields: *id001
+        fields:
+        - label: Tytuł
+          name: title
+          widget: string
+        - label: Opis
+          name: description
+          widget: text
+          required: false
+        - label: Zdjęcie główne
+          name: image
+          widget: image
+          required: false
+        - label: Dodatkowe zdjęcia
+          label_singular: Zdjęcie
+          name: photos
+          widget: list
+          required: false
+          fields:
+          - label: Zdjęcie
+            name: image
+            widget: image
+        - label: Widoczna
+          name: visible
+          widget: boolean
+          default: true
+        - label: Cena (opcjonalnie)
+          name: price
+          widget: string
+          required: false
+    - label: Sekcja 3
+      name: section_2
+      widget: object
+      fields:
+      - label: Nagłówek sekcji
+        name: heading2
+        widget: string
+      - label: Opis
+        name: description
+        widget: text
+      - label: Tekst przycisku 1
+        name: button_0
+        widget: string
+    - label: Dodatkowe sekcje / aktualności / opinie
+      name: extras
+      widget: list
+      required: false
+      fields:
+      - label: Nagłówek
+        name: title
+        widget: string
+      - label: Treść
+        name: description
+        widget: text
+      - label: Zdjęcie główne
+        name: image
+        widget: image
+        required: false
+      - label: Dodatkowe zdjęcia
+        label_singular: Zdjęcie
+        name: photos
+        widget: list
+        required: false
+        fields:
+        - label: Zdjęcie
+          name: image
+          widget: image
+      - label: Link YouTube
+        name: video
+        widget: string
+        required: false
+  - name: atrakcje
+    label: Atrakcje eventowe (podstrony)
+    file: content/atrakcje.json
+    fields:
+    - label: Tytuł SEO
+      name: seo_title
+      widget: string
+    - label: Opis SEO
+      name: seo_description
+      widget: text
+    - label: Sekcja 1
+      name: section_0
+      widget: object
+      fields:
+      - label: Nadtytuł
+        name: eyebrow
+        widget: string
+      - label: Nagłówek
+        name: heading
+        widget: string
+      - label: Opis
+        name: description
+        widget: text
+    - label: Sekcja 2
+      name: section_1
+      widget: object
+      fields:
+      - label: Nadtytuł
+        name: eyebrow
+        widget: string
+      - label: Nagłówek sekcji
+        name: heading2
+        widget: string
+      - label: Atrakcje – dodaj / edytuj podstronę
+        name: cards
+        widget: list
+        fields:
+        - label: Tytuł
+          name: title
+          widget: string
+        - label: Adres podstrony (unikalny)
+          name: slug
+          widget: string
+          hint: Małe litery bez polskich znaków, np. fotolustro. Nie zmieniaj po publikacji, by zachować adres.
+          pattern:
+          - ^[a-z0-9]+(?:-[a-z0-9]+)*$
+          - Użyj małych liter, cyfr i myślników.
+        - label: Opis
+          name: description
+          widget: text
+          required: false
+        - label: Zdjęcie główne
+          name: image
+          widget: image
+          required: false
+        - label: Dodatkowe zdjęcia
+          label_singular: Zdjęcie
+          name: photos
+          widget: list
+          required: false
+          fields:
+          - label: Zdjęcie
+            name: image
+            widget: image
+        - label: Widoczna
+          name: visible
+          widget: boolean
+          default: true
+        - label: Cena (opcjonalnie)
+          name: price
+          widget: string
+          required: false
+        - label: Pełny opis podstrony
+          name: detail
+          widget: text
+          required: false
+        - label: Link do filmu YouTube
+          name: video
+          widget: string
+          required: false
+        - label: Tytuł SEO podstrony
+          name: seo_title
+          widget: string
+          required: false
+        - label: Opis SEO podstrony
+          name: seo_description
+          widget: text
+          required: false
+        label_singular: Atrakcję
     - label: Sekcja 3
       name: section_2
       widget: object
