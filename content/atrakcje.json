@@ -24,7 +24,12 @@
         "image": "assets/foto-7-1.webp",
         "visible": true,
         "price": "",
-        "slug": "fotobudka-360"
+        "slug": "fotobudka-360",
+        "photos": [
+          {
+            "image": "/assets/860624006_122191954310872696_3467989599734509514_n.jfif"
+          }
+        ]
       },
       {
         "title": "Ciężki dym",
